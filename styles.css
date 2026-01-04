@@ -1,3 +1,8 @@
+:root {
+    --body-padding-horizontal-1: 10vw;
+    --body-padding-horizontal-2: 15vw;
+}
+
 * {
     box-sizing: border-box;
 }
