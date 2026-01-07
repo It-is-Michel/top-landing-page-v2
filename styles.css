@@ -48,6 +48,8 @@ body {
 }
 
 .hero-section {
+    height: 45vh;
+    
     padding: 0 var(--body-padding-horizontal-1);
     
     display: flex;
