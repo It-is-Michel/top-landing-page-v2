@@ -19,3 +19,7 @@ body {
     
     background-color: #1F2937;
 }
+
+.header__logo {
+    margin: 0;
+}
