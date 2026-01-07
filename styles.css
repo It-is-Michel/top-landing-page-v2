@@ -54,6 +54,7 @@ body {
     
     display: flex;
     align-items: center;
+    gap: 2rem;
 
     background-color: #1F2937;
 }
