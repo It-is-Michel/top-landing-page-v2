@@ -94,5 +94,9 @@ body {
 }
 
 .hero-section__image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
     background-color: rgb(223, 223, 223);
 }
