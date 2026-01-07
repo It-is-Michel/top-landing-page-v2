@@ -58,6 +58,11 @@ body {
     background-color: #1F2937;
 }
 
+.hero-section__left-side,
+.hero-section__right-side {
+    flex: 1;
+}
+
 .hero-section__title {
     margin: 0;
 
