@@ -48,11 +48,11 @@ body {
 }
 
 .hero-section {
-    background-color: #1F2937;
-
     padding: 0 var(--body-padding-horizontal-1);
-
+    
     display: flex;
+    
+    background-color: #1F2937;
 }
 
 .hero-section__title {
