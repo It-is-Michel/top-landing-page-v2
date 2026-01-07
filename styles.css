@@ -99,4 +99,7 @@ body {
     align-items: center;
 
     background-color: rgb(136, 136, 136);
+
+    font-family: "Roboto", "Alegreya Sans", sans-serif;
+    color: #F9FAF8;
 }
