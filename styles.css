@@ -28,3 +28,8 @@ body {
     font-weight: 900;
     color: #f9faf8;
 }
+
+.header__links {
+    padding: 0;
+    margin: 0;
+}
