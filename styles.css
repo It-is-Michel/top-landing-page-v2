@@ -78,4 +78,9 @@ body {
     padding: 0.5rem 1.5rem;
 
     background-color: #3882F6;
+
+    font-family: "Roboto", "Alegreya Sans", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #F9FAF8;
 }
