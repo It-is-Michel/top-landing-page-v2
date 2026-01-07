@@ -63,3 +63,9 @@ body {
     font-weight: 900;
     color: #F9FAF8;
 }
+
+.hero-section__subtext {
+    font-family: "Roboto", "Alegreya Sans", sans-serif;
+    font-size: 18px;
+    color: #E5E7Eb;
+}
