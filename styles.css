@@ -53,7 +53,8 @@ body {
     padding: 0 var(--body-padding-horizontal-1);
     
     display: flex;
-    
+    align-items: center;
+
     background-color: #1F2937;
 }
 
