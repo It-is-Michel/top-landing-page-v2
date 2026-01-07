@@ -71,3 +71,8 @@ body {
     font-size: 18px;
     color: #E5E7Eb;
 }
+
+.hero-section__sing-up-button {
+    border: 0;
+    border-radius: 0.5rem;
+}
