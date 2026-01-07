@@ -39,3 +39,10 @@ body {
 
     list-style: none;
 }
+
+.header__link {
+    font-family: "Roboto", "Alegreya Sans", sans-serif;
+    font-size: 1.2rem;
+    color: #e5e7eb;
+    text-decoration: none;
+}
