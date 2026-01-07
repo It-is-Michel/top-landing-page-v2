@@ -22,4 +22,9 @@ body {
 
 .header__logo {
     margin: 0;
+
+    font-family: "Roboto", "Alegreya Sans", sans-serif;
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: #f9faf8;
 }
