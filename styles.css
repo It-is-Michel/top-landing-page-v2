@@ -216,3 +216,7 @@ body {
 .footer {
     background-color: #1F2937;
 }
+
+.footer__copyright {
+    margin: 0;
+}
