@@ -172,3 +172,7 @@ body {
     font-weight: 700;
     text-align: right;
 }
+
+.cta-section {
+    padding: 0 var(--body-padding-horizontal-1)
+}
