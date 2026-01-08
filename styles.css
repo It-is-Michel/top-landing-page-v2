@@ -154,6 +154,8 @@ body {
 
 .quote-section__text,
 .quote-section__author {
+    margin: 0 0;
+    
     font-family: "Roboto", "Alegreya Sans", sans-serif;
 }
 
