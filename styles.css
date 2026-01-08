@@ -125,3 +125,7 @@ body {
     font-weight: 900;
     color: #1F2937;
 }
+
+.info-section__info-wrapper {
+    display: flex;
+}
