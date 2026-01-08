@@ -195,3 +195,7 @@ body {
 .cta-section__title {
     font-weight: bold;
 }
+
+.cta-section__sing-up-button {
+    background-color: #3882F6;
+}
