@@ -202,3 +202,10 @@ body {
 
     background-color: #3882F6;
 }
+
+.cta-section__sing-up-button {
+    font-family: "Roboto", "Alegreya Sans", sans-serif;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #F9FAF8;
+}
