@@ -177,5 +177,7 @@ body {
     margin: 0 var(--body-padding-horizontal-1);
     border-radius: 0.5rem;
 
+    display: flex;
+
     background-color: #3882F6;
 }
