@@ -110,3 +110,7 @@ body {
     font-family: "Roboto", "Alegreya Sans", sans-serif;
     color: #F9FAF8;
 }
+
+.info-section {
+    padding: 0 var(--body-padding-horizontal-2)
+}
