@@ -191,3 +191,7 @@ body {
     font-family: "Roboto", "Alegreya Sans", sans-serif;
     color: #F9FAF8;
 }
+
+.cta-section__title {
+    margin-bottom: 0.5rem;
+}
