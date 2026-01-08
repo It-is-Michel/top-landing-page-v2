@@ -129,3 +129,7 @@ body {
 .info-section__info-wrapper {
     display: flex;
 }
+
+.info-block__image {
+    aspect-ratio: 1/1;
+}
