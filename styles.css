@@ -160,6 +160,8 @@ body {
 }
 
 .quote-section__text {
+    margin: 0.5rem 0;
+
     font-size: 36px;
     font-weight: 300;
     font-style: italic;
