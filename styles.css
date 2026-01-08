@@ -205,6 +205,8 @@ body {
 }
 
 .cta-section__sing-up-button {
+    padding: 0 2rem;
+
     font-family: "Roboto", "Alegreya Sans", sans-serif;
     font-size: 1.1rem;
     font-weight: bold;
