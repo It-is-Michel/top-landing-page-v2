@@ -147,5 +147,7 @@ body {
 }
 
 .quote-section {
+    padding: 0 var(--body-padding-horizontal-2);
+
     background-color: #E5E7EB;
 }
