@@ -197,5 +197,8 @@ body {
 }
 
 .cta-section__sing-up-button {
+    border: solid 2px #F9FAF8;
+    border-radius: 0.5rem;
+
     background-color: #3882F6;
 }
