@@ -94,6 +94,10 @@ body {
     color: #F9FAF8;
 }
 
+.hero-section__sing-up-button:hover {
+    background-color: #3272da;
+}
+
 .hero-section__image {
     height: 180px;
 
