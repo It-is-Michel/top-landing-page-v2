@@ -176,7 +176,7 @@ body {
 .cta-section {
     padding: 2rem 10vw;
     border-radius: 0.5rem;
-    margin: 0 var(--body-padding-horizontal-1);
+    margin: 6rem var(--body-padding-horizontal-1);
 
     display: flex;
     justify-content: space-between;
