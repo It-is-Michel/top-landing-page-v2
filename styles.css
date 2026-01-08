@@ -186,6 +186,8 @@ body {
 
 .cta-section__title,
 .cta-section__subtext {
+    margin: 0;
+
     font-family: "Roboto", "Alegreya Sans", sans-serif;
     color: #F9FAF8;
 }
