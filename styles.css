@@ -175,4 +175,6 @@ body {
 
 .cta-section {
     margin: 0 var(--body-padding-horizontal-1);
+
+    background-color: #3882F6;
 }
