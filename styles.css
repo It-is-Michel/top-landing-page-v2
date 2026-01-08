@@ -179,6 +179,7 @@ body {
     margin: 0 var(--body-padding-horizontal-1);
 
     display: flex;
+    justify-content: space-between;
 
     background-color: #3882F6;
 }
