@@ -174,5 +174,5 @@ body {
 }
 
 .cta-section {
-    padding: 0 var(--body-padding-horizontal-1)
+    margin: 0 var(--body-padding-horizontal-1);
 }
