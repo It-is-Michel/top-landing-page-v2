@@ -155,13 +155,14 @@ body {
 .quote-section__text,
 .quote-section__author {
     margin: 0 0;
-    
+
     font-family: "Roboto", "Alegreya Sans", sans-serif;
 }
 
 .quote-section__text {
     font-size: 36px;
     font-weight: 300;
+    font-style: italic;
     color: #1F2937;
 }
 
