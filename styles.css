@@ -162,3 +162,7 @@ body {
     font-weight: 300;
     color: #1F2937;
 }
+
+.quote-section__author {
+    font-weight: 700;
+}
