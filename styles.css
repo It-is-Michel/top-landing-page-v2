@@ -181,3 +181,8 @@ body {
 
     background-color: #3882F6;
 }
+
+.cta-section__title,
+.cta-section__subtext {
+    font-family: "Roboto", "Alegreya Sans", sans-serif;
+}
