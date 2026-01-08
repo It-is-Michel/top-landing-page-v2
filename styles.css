@@ -174,8 +174,8 @@ body {
 }
 
 .cta-section {
-    margin: 0 var(--body-padding-horizontal-1);
     border-radius: 0.5rem;
+    margin: 0 var(--body-padding-horizontal-1);
 
     display: flex;
 
